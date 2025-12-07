@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Recommendations</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <h2>AI Recommendations</h2>
+
+    <div class="search-container">
+        <input id="recInput" type="text" placeholder="Search e.g. best hotels">
+        <button onclick="getAIRecommendations()">Search</button>
+    </div>
+
+    <div id="recResults"></div>
+
+    <script src="js/api.js"></script>
+    <script src="js/recommend.js"></script>
+</body>
+</html>
