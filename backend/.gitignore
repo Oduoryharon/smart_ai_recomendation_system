@@ -1,0 +1,47 @@
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+
+# --- Environment variables (API keys, secrets) ---
+.env
+.env.local
+.env.*.local
+
+# --- IDE / Editor files ---
+.vscode/
+.idea/
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+
+# --- Logs ---
+*.log
+
+# --- ChromaDB / Vector DB ---
+chroma/
+chroma_db/
+*.sqlite3
+*.db
+
+# --- Cache ---
+.cache/
+*.cache
+
+# --- Build / Packaging ---
+build/
+dist/
+*.egg-info/
+
+# --- FastAPI / Uvicorn reload artifacts ---
+*.pid
+
+# --- Jupyter ---
+.ipynb_checkpoints/
